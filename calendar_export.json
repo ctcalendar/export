@@ -66226,19 +66226,20 @@
     "2026-12-09": {
       "items": [
         {
-          "name": "SC",
+          "name": "BW",
           "role": "doctor",
-          "color": "#FFB3BA",
+          "color": "#B2C9FF",
           "status": "normal",
+          "overtimeValue": null,
+          "partialValue": null,
           "recurringDaysOfWeek": [
-            1,
             2,
             3,
             4,
-            6
+            5
           ],
-          "recurrenceId": "series-SC",
-          "recurrenceMasterDate": "2025-01-01",
+          "recurrenceId": "series-BW-1758866026727",
+          "recurrenceMasterDate": "2026-03-03",
           "isException": false
         },
         {
@@ -66257,25 +66258,9 @@
           "isException": false
         },
         {
-          "name": "DC",
-          "role": "frontDesk",
-          "color": "#BAE1FF",
-          "status": "normal",
-          "recurringDaysOfWeek": [
-            1,
-            2,
-            3,
-            4,
-            5
-          ],
-          "recurrenceId": "series-DC",
-          "recurrenceMasterDate": "2025-01-01",
-          "isException": false
-        },
-        {
-          "name": "MH",
-          "role": "frontDesk",
-          "color": "#E0BBE4",
+          "name": "SC",
+          "role": "doctor",
+          "color": "#FFB3BA",
           "status": "normal",
           "recurringDaysOfWeek": [
             1,
@@ -66284,22 +66269,7 @@
             4,
             6
           ],
-          "recurrenceId": "series-MH",
-          "recurrenceMasterDate": "2025-01-01",
-          "isException": false
-        },
-        {
-          "name": "LC",
-          "role": "backSupport",
-          "color": "#D4A5A5",
-          "status": "normal",
-          "recurringDaysOfWeek": [
-            1,
-            2,
-            3,
-            4
-          ],
-          "recurrenceId": "series-LC",
+          "recurrenceId": "series-SC",
           "recurrenceMasterDate": "2025-01-01",
           "isException": false
         },
@@ -66315,6 +66285,21 @@
             6
           ],
           "recurrenceId": "series-JH",
+          "recurrenceMasterDate": "2025-01-01",
+          "isException": false
+        },
+        {
+          "name": "LC",
+          "role": "backSupport",
+          "color": "#D4A5A5",
+          "status": "normal",
+          "recurringDaysOfWeek": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "recurrenceId": "series-LC",
           "recurrenceMasterDate": "2025-01-01",
           "isException": false
         },
@@ -66350,21 +66335,38 @@
           "isException": false
         },
         {
-          "name": "BW",
-          "role": "doctor",
-          "color": "#B2C9FF",
+          "name": "MH",
+          "role": "frontDesk",
+          "color": "#E0BBE4",
           "status": "normal",
-          "overtimeValue": null,
-          "partialValue": null,
           "recurringDaysOfWeek": [
+            1,
+            2,
+            3,
+            4,
+            6
+          ],
+          "recurrenceId": "series-MH",
+          "recurrenceMasterDate": "2025-01-01",
+          "isException": false
+        },
+        {
+          "name": "DC",
+          "role": "vacation",
+          "color": "#D4A5A5",
+          "status": "vacation",
+          "recurringDaysOfWeek": [
+            1,
             2,
             3,
             4,
             5
           ],
-          "recurrenceId": "series-BW-1758866026727",
-          "recurrenceMasterDate": "2026-03-03",
-          "isException": false
+          "recurrenceId": "series-DC",
+          "recurrenceMasterDate": "2025-01-01",
+          "isException": true,
+          "overtimeValue": null,
+          "partialValue": null
         }
       ],
       "dayNotes": ""
@@ -66983,19 +66985,20 @@
     "2026-12-16": {
       "items": [
         {
-          "name": "SC",
+          "name": "BW",
           "role": "doctor",
-          "color": "#FFB3BA",
+          "color": "#B2C9FF",
           "status": "normal",
+          "overtimeValue": null,
+          "partialValue": null,
           "recurringDaysOfWeek": [
-            1,
             2,
             3,
             4,
-            6
+            5
           ],
-          "recurrenceId": "series-SC",
-          "recurrenceMasterDate": "2025-01-01",
+          "recurrenceId": "series-BW-1758866026727",
+          "recurrenceMasterDate": "2026-03-03",
           "isException": false
         },
         {
@@ -67014,25 +67017,9 @@
           "isException": false
         },
         {
-          "name": "DC",
-          "role": "frontDesk",
-          "color": "#BAE1FF",
-          "status": "normal",
-          "recurringDaysOfWeek": [
-            1,
-            2,
-            3,
-            4,
-            5
-          ],
-          "recurrenceId": "series-DC",
-          "recurrenceMasterDate": "2025-01-01",
-          "isException": false
-        },
-        {
-          "name": "MH",
-          "role": "frontDesk",
-          "color": "#E0BBE4",
+          "name": "SC",
+          "role": "doctor",
+          "color": "#FFB3BA",
           "status": "normal",
           "recurringDaysOfWeek": [
             1,
@@ -67041,22 +67028,7 @@
             4,
             6
           ],
-          "recurrenceId": "series-MH",
-          "recurrenceMasterDate": "2025-01-01",
-          "isException": false
-        },
-        {
-          "name": "LC",
-          "role": "backSupport",
-          "color": "#D4A5A5",
-          "status": "normal",
-          "recurringDaysOfWeek": [
-            1,
-            2,
-            3,
-            4
-          ],
-          "recurrenceId": "series-LC",
+          "recurrenceId": "series-SC",
           "recurrenceMasterDate": "2025-01-01",
           "isException": false
         },
@@ -67072,6 +67044,21 @@
             6
           ],
           "recurrenceId": "series-JH",
+          "recurrenceMasterDate": "2025-01-01",
+          "isException": false
+        },
+        {
+          "name": "LC",
+          "role": "backSupport",
+          "color": "#D4A5A5",
+          "status": "normal",
+          "recurringDaysOfWeek": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "recurrenceId": "series-LC",
           "recurrenceMasterDate": "2025-01-01",
           "isException": false
         },
@@ -67107,21 +67094,38 @@
           "isException": false
         },
         {
-          "name": "BW",
-          "role": "doctor",
-          "color": "#B2C9FF",
+          "name": "MH",
+          "role": "frontDesk",
+          "color": "#E0BBE4",
           "status": "normal",
-          "overtimeValue": null,
-          "partialValue": null,
           "recurringDaysOfWeek": [
+            1,
+            2,
+            3,
+            4,
+            6
+          ],
+          "recurrenceId": "series-MH",
+          "recurrenceMasterDate": "2025-01-01",
+          "isException": false
+        },
+        {
+          "name": "DC",
+          "role": "vacation",
+          "color": "#D4A5A5",
+          "status": "vacation",
+          "recurringDaysOfWeek": [
+            1,
             2,
             3,
             4,
             5
           ],
-          "recurrenceId": "series-BW-1758866026727",
-          "recurrenceMasterDate": "2026-03-03",
-          "isException": false
+          "recurrenceId": "series-DC",
+          "recurrenceMasterDate": "2025-01-01",
+          "isException": true,
+          "overtimeValue": null,
+          "partialValue": null
         }
       ],
       "dayNotes": ""
@@ -92022,161 +92026,6 @@
       ],
       "dayNotes": ""
     },
-    "2027-07-05": {
-      "items": [
-        {
-          "name": "TZ",
-          "role": "frontDesk",
-          "color": "#D4A5A5",
-          "status": "normal",
-          "overtimeValue": null,
-          "partialValue": null,
-          "recurringDaysOfWeek": [
-            1,
-            6
-          ],
-          "recurrenceId": "series-TZ-1758866766082",
-          "recurrenceMasterDate": "2026-07-27",
-          "isException": false
-        },
-        {
-          "name": "SC",
-          "role": "doctor",
-          "color": "#BCE29E",
-          "status": "normal",
-          "overtimeValue": null,
-          "partialValue": null,
-          "recurringDaysOfWeek": [
-            1,
-            2,
-            3,
-            4,
-            6
-          ],
-          "recurrenceId": "series-SC-1783408119006",
-          "recurrenceMasterDate": "2027-01-02",
-          "isException": false
-        },
-        {
-          "name": "CC",
-          "role": "doctor",
-          "color": "#FFEAB2",
-          "status": "normal",
-          "overtimeValue": null,
-          "partialValue": null,
-          "recurringDaysOfWeek": [
-            1,
-            2,
-            3,
-            5
-          ],
-          "recurrenceId": "series-CC-1783408288557",
-          "recurrenceMasterDate": "2027-01-04",
-          "isException": false
-        },
-        {
-          "name": "LY",
-          "role": "frontDesk",
-          "color": "#D4A5A5",
-          "status": "normal",
-          "overtimeValue": null,
-          "partialValue": null,
-          "recurringDaysOfWeek": [
-            1,
-            2,
-            3,
-            4,
-            5
-          ],
-          "recurrenceId": "series-LY-1783408325807",
-          "recurrenceMasterDate": "2027-01-04",
-          "isException": false
-        },
-        {
-          "name": "LC",
-          "role": "backSupport",
-          "color": "#FFC9B2",
-          "status": "normal",
-          "overtimeValue": null,
-          "partialValue": null,
-          "recurringDaysOfWeek": [
-            1,
-            2,
-            3,
-            4
-          ],
-          "recurrenceId": "series-LC-1783408356675",
-          "recurrenceMasterDate": "2027-01-04",
-          "isException": false
-        },
-        {
-          "name": "MH",
-          "role": "frontDesk",
-          "color": "#D4A5A5",
-          "status": "normal",
-          "overtimeValue": null,
-          "partialValue": null,
-          "recurrenceId": "series-AD-1783408443875",
-          "recurrenceMasterDate": "2027-01-04",
-          "recurringDaysOfWeek": [
-            1,
-            2,
-            3,
-            4,
-            6
-          ],
-          "isException": false
-        },
-        {
-          "name": "AD",
-          "role": "backSupport",
-          "color": "#FFC9B2",
-          "status": "normal",
-          "overtimeValue": null,
-          "partialValue": null,
-          "recurringDaysOfWeek": [
-            1,
-            2,
-            5,
-            6
-          ],
-          "recurrenceId": "series-AD-1783408509044",
-          "recurrenceMasterDate": "2027-01-04",
-          "isException": false
-        },
-        {
-          "name": "AL",
-          "role": "doctor",
-          "color": "#C9B2FF",
-          "status": "normal",
-          "overtimeValue": null,
-          "partialValue": null,
-          "recurringDaysOfWeek": [
-            1,
-            4,
-            5
-          ],
-          "recurrenceId": "series-AL-1783408936865",
-          "recurrenceMasterDate": "2027-03-01",
-          "isException": false
-        },
-        {
-          "name": "KD",
-          "role": "backSupport",
-          "color": "#FFC9B2",
-          "status": "normal",
-          "overtimeValue": null,
-          "partialValue": null,
-          "recurringDaysOfWeek": [
-            1
-          ],
-          "recurrenceId": "series-KD-1794470202320",
-          "recurrenceMasterDate": "2027-01-04",
-          "isException": false
-        }
-      ],
-      "dayNotes": ""
-    },
     "2027-07-10": {
       "items": [
         {
@@ -103248,144 +103097,6 @@
           ],
           "recurrenceId": "series-KD-1794469682633",
           "recurrenceMasterDate": "2027-01-08",
-          "isException": false
-        }
-      ],
-      "dayNotes": ""
-    },
-    "2027-11-25": {
-      "items": [
-        {
-          "name": "TZ",
-          "role": "frontDesk",
-          "color": "#D4A5A5",
-          "status": "normal",
-          "overtimeValue": null,
-          "partialValue": null,
-          "recurringDaysOfWeek": [
-            4,
-            5
-          ],
-          "recurrenceId": "series-TZ-1766473914936",
-          "recurrenceMasterDate": "2026-03-05",
-          "isException": false
-        },
-        {
-          "name": "SC",
-          "role": "doctor",
-          "color": "#BCE29E",
-          "status": "normal",
-          "overtimeValue": null,
-          "partialValue": null,
-          "recurringDaysOfWeek": [
-            1,
-            2,
-            3,
-            4,
-            6
-          ],
-          "recurrenceId": "series-SC-1783408119006",
-          "recurrenceMasterDate": "2027-01-02",
-          "isException": false
-        },
-        {
-          "name": "LY",
-          "role": "frontDesk",
-          "color": "#D4A5A5",
-          "status": "normal",
-          "overtimeValue": null,
-          "partialValue": null,
-          "recurringDaysOfWeek": [
-            1,
-            2,
-            3,
-            4,
-            5
-          ],
-          "recurrenceId": "series-LY-1783408325807",
-          "recurrenceMasterDate": "2027-01-04",
-          "isException": false
-        },
-        {
-          "name": "JH",
-          "role": "backSupport",
-          "color": "#FFC9B2",
-          "status": "normal",
-          "overtimeValue": null,
-          "partialValue": null,
-          "recurringDaysOfWeek": [
-            3,
-            4,
-            5,
-            6
-          ],
-          "recurrenceId": "series-JH-1783408381125",
-          "recurrenceMasterDate": "2027-01-06",
-          "isException": false
-        },
-        {
-          "name": "MH",
-          "role": "backSupport",
-          "color": "#D4A5A5",
-          "status": "normal",
-          "overtimeValue": null,
-          "partialValue": null,
-          "recurrenceId": "series-AD-1783408443875",
-          "recurrenceMasterDate": "2027-01-04",
-          "recurringDaysOfWeek": [
-            1,
-            2,
-            3,
-            4,
-            6
-          ],
-          "isException": true
-        },
-        {
-          "name": "AL",
-          "role": "doctor",
-          "color": "#C9B2FF",
-          "status": "normal",
-          "overtimeValue": null,
-          "partialValue": null,
-          "recurringDaysOfWeek": [
-            1,
-            4,
-            5
-          ],
-          "recurrenceId": "series-AL-1783408936865",
-          "recurrenceMasterDate": "2027-03-01",
-          "isException": false
-        },
-        {
-          "name": "BW",
-          "role": "doctor",
-          "color": "#B2C9FF",
-          "status": "normal",
-          "overtimeValue": null,
-          "partialValue": null,
-          "recurringDaysOfWeek": [
-            2,
-            3,
-            4,
-            5
-          ],
-          "recurrenceId": "series-BW-1783408954614",
-          "recurrenceMasterDate": "2027-03-02",
-          "isException": false
-        },
-        {
-          "name": "KD",
-          "role": "backSupport",
-          "color": "#FFC9B2",
-          "status": "normal",
-          "overtimeValue": null,
-          "partialValue": null,
-          "recurringDaysOfWeek": [
-            4
-          ],
-          "recurrenceId": "series-KD-1794469981650",
-          "recurrenceMasterDate": "2027-01-07",
           "isException": false
         }
       ],
@@ -132651,160 +132362,6 @@
       ],
       "dayNotes": ""
     },
-    "2027-09-06": {
-      "items": [
-        {
-          "name": "SC",
-          "role": "doctor",
-          "color": "#BCE29E",
-          "status": "normal",
-          "overtimeValue": null,
-          "partialValue": null,
-          "recurringDaysOfWeek": [
-            1,
-            2,
-            3,
-            4,
-            6
-          ],
-          "recurrenceId": "series-SC-1783408119006",
-          "recurrenceMasterDate": "2027-01-02",
-          "isException": false
-        },
-        {
-          "name": "CC",
-          "role": "doctor",
-          "color": "#FFEAB2",
-          "status": "normal",
-          "overtimeValue": null,
-          "partialValue": null,
-          "recurringDaysOfWeek": [
-            1,
-            2,
-            3,
-            5
-          ],
-          "recurrenceId": "series-CC-1783408288557",
-          "recurrenceMasterDate": "2027-01-04",
-          "isException": false
-        },
-        {
-          "name": "LY",
-          "role": "frontDesk",
-          "color": "#D4A5A5",
-          "status": "normal",
-          "overtimeValue": null,
-          "partialValue": null,
-          "recurringDaysOfWeek": [
-            1,
-            2,
-            3,
-            4,
-            5
-          ],
-          "recurrenceId": "series-LY-1783408325807",
-          "recurrenceMasterDate": "2027-01-04",
-          "isException": false
-        },
-        {
-          "name": "LC",
-          "role": "backSupport",
-          "color": "#FFC9B2",
-          "status": "normal",
-          "overtimeValue": null,
-          "partialValue": null,
-          "recurringDaysOfWeek": [
-            1,
-            2,
-            3,
-            4
-          ],
-          "recurrenceId": "series-LC-1783408356675",
-          "recurrenceMasterDate": "2027-01-04",
-          "isException": false
-        },
-        {
-          "name": "MH",
-          "role": "frontDesk",
-          "color": "#D4A5A5",
-          "status": "normal",
-          "overtimeValue": null,
-          "partialValue": null,
-          "recurrenceId": "series-AD-1783408443875",
-          "recurrenceMasterDate": "2027-01-04",
-          "recurringDaysOfWeek": [
-            1,
-            2,
-            3,
-            4,
-            6
-          ],
-          "isException": false
-        },
-        {
-          "name": "AD",
-          "role": "backSupport",
-          "color": "#FFC9B2",
-          "status": "normal",
-          "overtimeValue": null,
-          "partialValue": null,
-          "recurringDaysOfWeek": [
-            1,
-            2,
-            5,
-            6
-          ],
-          "recurrenceId": "series-AD-1783408509044",
-          "recurrenceMasterDate": "2027-01-04",
-          "isException": false
-        },
-        {
-          "name": "AL",
-          "role": "doctor",
-          "color": "#C9B2FF",
-          "status": "normal",
-          "overtimeValue": null,
-          "partialValue": null,
-          "recurringDaysOfWeek": [
-            1,
-            4,
-            5
-          ],
-          "recurrenceId": "series-AL-1783408936865",
-          "recurrenceMasterDate": "2027-03-01",
-          "isException": false
-        },
-        {
-          "name": "KD",
-          "role": "backSupport",
-          "color": "#FFC9B2",
-          "status": "normal",
-          "overtimeValue": null,
-          "partialValue": null,
-          "recurringDaysOfWeek": [
-            1
-          ],
-          "recurrenceId": "series-KD-1794470202320",
-          "recurrenceMasterDate": "2027-01-04",
-          "isException": false
-        },
-        {
-          "name": "TZ",
-          "role": "frontDesk",
-          "color": "#D4A5A5",
-          "status": "normal",
-          "overtimeValue": null,
-          "partialValue": null,
-          "recurringDaysOfWeek": [
-            1
-          ],
-          "recurrenceId": "series-TZ-1794470357572",
-          "recurrenceMasterDate": "2027-08-02",
-          "isException": false
-        }
-      ],
-      "dayNotes": ""
-    },
     "2027-09-07": {
       "items": [
         {
@@ -141268,109 +140825,6 @@
       ],
       "dayNotes": ""
     },
-    "2027-12-25": {
-      "items": [
-        {
-          "name": "SC",
-          "role": "doctor",
-          "color": "#BCE29E",
-          "status": "normal",
-          "overtimeValue": null,
-          "partialValue": null,
-          "recurringDaysOfWeek": [
-            1,
-            2,
-            3,
-            4,
-            6
-          ],
-          "recurrenceId": "series-SC-1783408119006",
-          "recurrenceMasterDate": "2027-01-02",
-          "isException": false
-        },
-        {
-          "name": "JH",
-          "role": "backSupport",
-          "color": "#FFC9B2",
-          "status": "normal",
-          "overtimeValue": null,
-          "partialValue": null,
-          "recurringDaysOfWeek": [
-            3,
-            4,
-            5,
-            6
-          ],
-          "recurrenceId": "series-JH-1783408381125",
-          "recurrenceMasterDate": "2027-01-06",
-          "isException": false
-        },
-        {
-          "name": "TK",
-          "role": "backSupport",
-          "color": "#FFC9B2",
-          "status": "normal",
-          "overtimeValue": null,
-          "partialValue": null,
-          "recurringDaysOfWeek": [
-            2,
-            3,
-            5,
-            6
-          ],
-          "recurrenceId": "series-TK-1783408413226",
-          "recurrenceMasterDate": "2027-01-05",
-          "isException": false
-        },
-        {
-          "name": "MH",
-          "role": "frontDesk",
-          "color": "#D4A5A5",
-          "status": "normal",
-          "overtimeValue": null,
-          "partialValue": null,
-          "recurrenceId": "series-AD-1783408443875",
-          "recurrenceMasterDate": "2027-01-04",
-          "recurringDaysOfWeek": [
-            1,
-            2,
-            3,
-            4,
-            6
-          ],
-          "isException": false
-        },
-        {
-          "name": "BW",
-          "role": "doctor",
-          "color": "#B2C9FF",
-          "status": "normal",
-          "overtimeValue": null,
-          "partialValue": null,
-          "recurringDaysOfWeek": [
-            6
-          ],
-          "recurrenceId": "series-BW-1783408572329",
-          "recurrenceMasterDate": "2027-01-02",
-          "isException": false
-        },
-        {
-          "name": "KD",
-          "role": "backSupport",
-          "color": "#FFC9B2",
-          "status": "normal",
-          "overtimeValue": null,
-          "partialValue": null,
-          "recurringDaysOfWeek": [
-            6
-          ],
-          "recurrenceId": "series-KD-1794469554149",
-          "recurrenceMasterDate": "2027-01-02",
-          "isException": false
-        }
-      ],
-      "dayNotes": ""
-    },
     "2027-12-27": {
       "items": [
         {
@@ -141808,63 +141262,6 @@
           ],
           "recurrenceId": "series-BW-1783408954614",
           "recurrenceMasterDate": "2027-03-02",
-          "isException": false
-        }
-      ],
-      "dayNotes": ""
-    },
-    "2028-01-01": {
-      "items": [
-        {
-          "name": "JH",
-          "role": "backSupport",
-          "color": "#FFC9B2",
-          "status": "normal",
-          "overtimeValue": null,
-          "partialValue": null,
-          "recurringDaysOfWeek": [
-            3,
-            4,
-            5,
-            6
-          ],
-          "recurrenceId": "series-JH-1783408381125",
-          "recurrenceMasterDate": "2027-01-06",
-          "isException": false
-        },
-        {
-          "name": "TK",
-          "role": "backSupport",
-          "color": "#FFC9B2",
-          "status": "normal",
-          "overtimeValue": null,
-          "partialValue": null,
-          "recurringDaysOfWeek": [
-            2,
-            3,
-            5,
-            6
-          ],
-          "recurrenceId": "series-TK-1783408413226",
-          "recurrenceMasterDate": "2027-01-05",
-          "isException": false
-        },
-        {
-          "name": "MH",
-          "role": "frontDesk",
-          "color": "#D4A5A5",
-          "status": "normal",
-          "overtimeValue": null,
-          "partialValue": null,
-          "recurrenceId": "series-AD-1783408443875",
-          "recurrenceMasterDate": "2027-01-04",
-          "recurringDaysOfWeek": [
-            1,
-            2,
-            3,
-            4,
-            6
-          ],
           "isException": false
         }
       ],
@@ -143129,6 +142526,130 @@
       "dayNotes": ""
     },
     "2026-11-29": {
+      "items": [],
+      "dayNotes": ""
+    },
+    "2027-07-05": {
+      "items": [],
+      "dayNotes": ""
+    },
+    "2027-09-05": {
+      "items": [],
+      "dayNotes": ""
+    },
+    "2027-09-12": {
+      "items": [],
+      "dayNotes": ""
+    },
+    "2027-09-19": {
+      "items": [],
+      "dayNotes": ""
+    },
+    "2027-09-26": {
+      "items": [],
+      "dayNotes": ""
+    },
+    "2027-09-06": {
+      "items": [],
+      "dayNotes": ""
+    },
+    "2027-10-03": {
+      "items": [],
+      "dayNotes": ""
+    },
+    "2027-10-10": {
+      "items": [],
+      "dayNotes": ""
+    },
+    "2027-10-17": {
+      "items": [],
+      "dayNotes": ""
+    },
+    "2027-10-24": {
+      "items": [],
+      "dayNotes": ""
+    },
+    "2027-10-31": {
+      "items": [],
+      "dayNotes": ""
+    },
+    "2027-11-07": {
+      "items": [],
+      "dayNotes": ""
+    },
+    "2027-11-14": {
+      "items": [],
+      "dayNotes": ""
+    },
+    "2027-11-21": {
+      "items": [],
+      "dayNotes": ""
+    },
+    "2027-11-28": {
+      "items": [],
+      "dayNotes": ""
+    },
+    "2027-11-25": {
+      "items": [],
+      "dayNotes": ""
+    },
+    "2027-12-05": {
+      "items": [],
+      "dayNotes": ""
+    },
+    "2027-12-12": {
+      "items": [],
+      "dayNotes": ""
+    },
+    "2027-12-19": {
+      "items": [],
+      "dayNotes": ""
+    },
+    "2027-12-26": {
+      "items": [],
+      "dayNotes": ""
+    },
+    "2027-12-25": {
+      "items": [],
+      "dayNotes": ""
+    },
+    "2028-01-02": {
+      "items": [],
+      "dayNotes": ""
+    },
+    "2028-01-08": {
+      "items": [],
+      "dayNotes": ""
+    },
+    "2028-01-09": {
+      "items": [],
+      "dayNotes": ""
+    },
+    "2028-01-15": {
+      "items": [],
+      "dayNotes": ""
+    },
+    "2028-01-16": {
+      "items": [],
+      "dayNotes": ""
+    },
+    "2028-01-22": {
+      "items": [],
+      "dayNotes": ""
+    },
+    "2028-01-23": {
+      "items": [],
+      "dayNotes": ""
+    },
+    "2028-01-29": {
+      "items": [],
+      "dayNotes": ""
+    },
+    "2028-01-30": {
+      "items": [],
+      "dayNotes": ""
+    },
+    "2028-01-01": {
       "items": [],
       "dayNotes": ""
     }
