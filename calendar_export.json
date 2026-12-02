@@ -65528,8 +65528,8 @@
         {
           "name": "JH",
           "role": "backSupport",
-          "color": "#F3E5AB",
-          "status": "normal",
+          "color": "#FFC9B2",
+          "status": "partial",
           "recurringDaysOfWeek": [
             3,
             4,
@@ -65538,7 +65538,9 @@
           ],
           "recurrenceId": "series-JH",
           "recurrenceMasterDate": "2025-01-01",
-          "isException": false
+          "isException": true,
+          "overtimeValue": null,
+          "partialValue": "0.5"
         },
         {
           "name": "LC",
@@ -65558,8 +65560,8 @@
         {
           "name": "TK",
           "role": "backSupport",
-          "color": "#BCE29E",
-          "status": "normal",
+          "color": "#FFC9B2",
+          "status": "partial",
           "recurringDaysOfWeek": [
             2,
             3,
@@ -65568,7 +65570,9 @@
           ],
           "recurrenceId": "series-TK",
           "recurrenceMasterDate": "2025-01-01",
-          "isException": false
+          "isException": true,
+          "overtimeValue": null,
+          "partialValue": "4"
         },
         {
           "name": "LY",
