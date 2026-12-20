@@ -86169,9 +86169,9 @@
           "name": "JL",
           "role": "doctor",
           "color": "#FFB2C9",
-          "status": "normal",
+          "status": "partial",
           "overtimeValue": null,
-          "partialValue": null
+          "partialValue": "4"
         },
         {
           "name": "SC",
