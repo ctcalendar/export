@@ -67475,7 +67475,7 @@
           "name": "MH",
           "role": "backSupport",
           "color": "#D4A5A5",
-          "status": "normal",
+          "status": "partial",
           "recurringDaysOfWeek": [
             1,
             2,
@@ -67487,7 +67487,7 @@
           "recurrenceMasterDate": "2025-01-01",
           "isException": true,
           "overtimeValue": null,
-          "partialValue": null
+          "partialValue": "2"
         },
         {
           "name": "DC",
@@ -82775,21 +82775,6 @@
             6
           ],
           "isException": true
-        },
-        {
-          "name": "TZ",
-          "role": "frontDesk",
-          "color": "#D4A5A5",
-          "status": "normal",
-          "overtimeValue": null,
-          "partialValue": null,
-          "recurringDaysOfWeek": [
-            1,
-            6
-          ],
-          "recurrenceId": "series-TZ-1758866766082",
-          "recurrenceMasterDate": "2026-07-27",
-          "isException": false
         }
       ],
       "dayNotes": ""
@@ -85161,6 +85146,23 @@
           "isException": false
         },
         {
+          "name": "CC",
+          "role": "doctor",
+          "color": "#FFEAB2",
+          "status": "normal",
+          "overtimeValue": null,
+          "partialValue": null,
+          "recurringDaysOfWeek": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "recurrenceId": "series-CC-1783408288557",
+          "recurrenceMasterDate": "2027-01-04",
+          "isException": false
+        },
+        {
           "name": "SC",
           "role": "doctor",
           "color": "#BCE29E",
@@ -85179,37 +85181,19 @@
           "isException": false
         },
         {
-          "name": "CC",
-          "role": "doctor",
-          "color": "#FFEAB2",
+          "name": "AD",
+          "role": "backSupport",
+          "color": "#FFC9B2",
           "status": "normal",
           "overtimeValue": null,
           "partialValue": null,
           "recurringDaysOfWeek": [
             1,
             2,
-            3,
-            5
+            5,
+            6
           ],
-          "recurrenceId": "series-CC-1783408288557",
-          "recurrenceMasterDate": "2027-01-04",
-          "isException": false
-        },
-        {
-          "name": "LY",
-          "role": "frontDesk",
-          "color": "#D4A5A5",
-          "status": "normal",
-          "overtimeValue": null,
-          "partialValue": null,
-          "recurringDaysOfWeek": [
-            1,
-            2,
-            3,
-            4,
-            5
-          ],
-          "recurrenceId": "series-LY-1783408325807",
+          "recurrenceId": "series-AD-1783408509044",
           "recurrenceMasterDate": "2027-01-04",
           "isException": false
         },
@@ -85248,6 +85232,39 @@
           "isException": false
         },
         {
+          "name": "LY",
+          "role": "frontDesk",
+          "color": "#D4A5A5",
+          "status": "normal",
+          "overtimeValue": null,
+          "partialValue": null,
+          "recurringDaysOfWeek": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "recurrenceId": "series-LY-1783408325807",
+          "recurrenceMasterDate": "2027-01-04",
+          "isException": false
+        },
+        {
+          "name": "TZ",
+          "role": "frontDesk",
+          "color": "#D4A5A5",
+          "status": "normal",
+          "overtimeValue": null,
+          "partialValue": null,
+          "recurringDaysOfWeek": [
+            1,
+            6
+          ],
+          "recurrenceId": "series-TZ-1758866766082",
+          "recurrenceMasterDate": "2026-07-27",
+          "isException": true
+        },
+        {
           "name": "MH",
           "role": "vacation",
           "color": "#D4A5A5",
@@ -85264,23 +85281,6 @@
             6
           ],
           "isException": true
-        },
-        {
-          "name": "AD",
-          "role": "backSupport",
-          "color": "#FFC9B2",
-          "status": "normal",
-          "overtimeValue": null,
-          "partialValue": null,
-          "recurringDaysOfWeek": [
-            1,
-            2,
-            5,
-            6
-          ],
-          "recurrenceId": "series-AD-1783408509044",
-          "recurrenceMasterDate": "2027-01-04",
-          "isException": false
         }
       ],
       "dayNotes": ""
