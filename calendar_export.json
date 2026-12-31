@@ -86536,24 +86536,6 @@
           "isException": false
         },
         {
-          "name": "SC",
-          "role": "doctor",
-          "color": "#BCE29E",
-          "status": "normal",
-          "overtimeValue": null,
-          "partialValue": null,
-          "recurringDaysOfWeek": [
-            1,
-            2,
-            3,
-            4,
-            6
-          ],
-          "recurrenceId": "series-SC-1783408119006",
-          "recurrenceMasterDate": "2027-01-02",
-          "isException": false
-        },
-        {
           "name": "JH",
           "role": "backSupport",
           "color": "#FFC9B2",
@@ -86640,6 +86622,24 @@
             4,
             6
           ],
+          "isException": true
+        },
+        {
+          "name": "SC",
+          "role": "vacation",
+          "color": "#BCE29E",
+          "status": "vacation",
+          "overtimeValue": null,
+          "partialValue": null,
+          "recurringDaysOfWeek": [
+            1,
+            2,
+            3,
+            4,
+            6
+          ],
+          "recurrenceId": "series-SC-1783408119006",
+          "recurrenceMasterDate": "2027-01-02",
           "isException": true
         }
       ],
